@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.ss12_bai1.Ss12Bai1ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-21T07:43:35.106Z" hostname="BVCN8802" time="5.126">
+  <properties/>
+  <testcase name="contextLoads()" classname="org.example.ss12_bai1.Ss12Bai1ApplicationTests" time="1.282"/>
+  <system-out><![CDATA[14:43:35.576 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.example.ss12_bai1.Ss12Bai1ApplicationTests]: Ss12Bai1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:43:35.780 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.example.ss12_bai1.Ss12Bai1Application for test class org.example.ss12_bai1.Ss12Bai1ApplicationTests
+14:43:35.976 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.example.ss12_bai1.Ss12Bai1ApplicationTests]: Ss12Bai1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:43:35.979 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.example.ss12_bai1.Ss12Bai1Application for test class org.example.ss12_bai1.Ss12Bai1ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-04-21T14:43:36.584+07:00  INFO 19652 --- [ss12_bai1] [    Test worker] o.e.ss12_bai1.Ss12Bai1ApplicationTests   : Starting Ss12Bai1ApplicationTests using Java 21.0.10 with PID 19652 (started by Admin BVCN88 02 in C:\OneDrive\Documents\IT210\ss12_bai1)
+2026-04-21T14:43:36.587+07:00  INFO 19652 --- [ss12_bai1] [    Test worker] o.e.ss12_bai1.Ss12Bai1ApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:43:38.915+07:00  INFO 19652 --- [ss12_bai1] [    Test worker] o.e.ss12_bai1.Ss12Bai1ApplicationTests   : Started Ss12Bai1ApplicationTests in 2.816 seconds (process running for 5.554)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Admin BVCN88 02\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
